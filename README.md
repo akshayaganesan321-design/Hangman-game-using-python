@@ -1,0 +1,1 @@
+To design and implement a Hangman game in Python where the user guesses letters of a hidden word within a limited number of attempts. The game should provide feedback on correct and incorrect guesses and display the current state of the word after each attempt.
